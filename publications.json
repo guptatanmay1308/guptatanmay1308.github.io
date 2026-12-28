@@ -448,6 +448,204 @@
             "Clarify the missing documents and assess whether the gap prevents demonstrating compliance for your intended application. If it does, hold the specification approval until adequate evidence is available or consider an alternative. Keep the decision and relevant traceability records."
           ]
         ]
+      },
+      {
+        "url": "https://biorevasciences.com/quality-assurance-vs-quality-control-supplement-manufacturing/",
+        "title": "Quality Assurance vs Quality Control in Supplements | Ireland",
+        "blocks": [
+          [
+            true,
+            "Quality Assurance vs Quality Control: What Each Means in Supplement Manufacturing"
+          ],
+          [
+            false,
+            "One capsule fails a weight check. The next sample passes. What evidence should an Irish brand expect before the stock leaves the factory?"
+          ],
+          [
+            false,
+            "Quality assurance (QA) helps prevent errors by setting out how a supplement should be made, while quality control (QC) checks materials and products against agreed requirements. For an Irish brand comparing quality assurance vs quality control, the practical difference is who sets the rules for a check, who carries it out and who can act on the result."
+          ],
+          [
+            false,
+            "Take a capsule that weighs less than expected. A second sample comes back within limits. Would you be comfortable shipping the capsules filled between those two checks?"
+          ],
+          [
+            false,
+            "That’s a more revealing question than asking how many tests a manufacturer runs. At BioReva Sciences, we coordinate supplement manufacturing through our partners from Longford. Whether you’re planning capsules, tablets or powders, it’s worth agreeing how exceptions will be handled while the specification is still on the table."
+          ],
+          [
+            true,
+            "Quality assurance vs quality control: where does each start?"
+          ],
+          [
+            false,
+            "Long before the first capsule is filled, someone has to decide what counts as an acceptable fill, how to measure it and what happens if a result falls outside the agreed range. Defining and reviewing that system is QA work. Taking samples, measuring the fill and comparing the results with the specification are QC activities."
+          ],
+          [
+            false,
+            "The American Society for Quality describes assurance in terms of confidence that requirements will be met. Control focuses on fulfilling those requirements. The two overlap, particularly when a check prompts a change in how people work."
+          ],
+          [
+            false,
+            "One common shorthand for quality assurance vs quality control is “prevention versus detection”. It’s useful up to a point. A check during filling can catch a problem before another thousand capsules go through the machine. And QA work continues after production, when someone checks whether a corrective action actually worked."
+          ],
+          [
+            true,
+            "What does food quality control look like on the line?"
+          ],
+          [
+            false,
+            "Consider three points in a production run. These examples illustrate quality assurance vs quality control in practice, rather than a prescribed test schedule."
+          ],
+          [
+            true,
+            "Incoming ingredients"
+          ],
+          [
+            false,
+            "QA defines the approved ingredient grade, supplier requirements and how to deal with substitutions. QC checks the delivered material against that specification using the agreed identity checks and other relevant tests. If the grade on the delivery paperwork differs from the order, the first question is whether the right material arrived."
+          ],
+          [
+            true,
+            "Capsule filling"
+          ],
+          [
+            false,
+            "A useful quality assurance vs quality control comparison starts with the balance. The procedure should explain how to account for the empty shell, how often to sample and how to record individual results. If your specification refers to the powder alone, weighing a closed capsule without allowing for its shell answers the wrong question."
+          ],
+          [
+            false,
+            "Even a perfectly consistent fill weight can’t tell you how much of each ingredient is present. Two capsules can contain the same total mass of powder in different proportions. Where the question is nutrient content, ask what evidence supports that specific conclusion."
+          ],
+          [
+            true,
+            "Packing"
+          ],
+          [
+            false,
+            "An approved artwork file is little help if an obsolete roll of labels is still beside the line. A system for withdrawing old versions is one safeguard. Comparing a printed label on an actual pack with the approved version is another. That’s quality assurance vs quality control at the point where a mistake becomes visible to your customer."
+          ],
+          [
+            true,
+            "What happens when a capsule check fails?"
+          ],
+          [
+            false,
+            "Return to the light capsule. In this illustrative case, the result breaches an agreed action limit. The next sample passes after an adjustment. The line may now be running correctly, but the earlier stock still needs a decision."
+          ],
+          [
+            false,
+            "Here’s how a team might work through the discrepancy. The precise response depends on the product, the risk and the agreed procedure."
+          ],
+          [
+            false,
+            "Contain the issue. Pause filling where appropriate, identify potentially affected stock and prevent dispatch while it’s under review."
+          ],
+          [
+            false,
+            "Check the measurement. Keep the original result. Review the balance, shell allowance, sampling method and calculations before deciding whether the reading was reliable."
+          ],
+          [
+            false,
+            "Establish the extent. Look back to the previous satisfactory check and review earlier trends, stoppages and any changes to the powder or equipment. Extend the review if the evidence points further back."
+          ],
+          [
+            false,
+            "Decide what to do with the stock. Document the assessment, the reasons for the decision and who authorised it. If the evidence is insufficient, keep the stock on hold."
+          ],
+          [
+            false,
+            "A change in powder density is one possible line of enquiry. With a fixed volume of powder, a lower bulk density means less mass. That makes density worth checking, not a proven cause. Simply turning up the fill setting could leave the underlying problem unexplained."
+          ],
+          [
+            false,
+            "Once the line restarts, the quality assurance vs quality control question changes. A satisfactory result tells you about that sample. A review of subsequent runs can show whether the change prevented a repeat."
+          ],
+          [
+            true,
+            "Which checks are legally required in Ireland?"
+          ],
+          [
+            false,
+            "Irish supplement manufacturers operate under food law. The FSAI’s HACCP principles explain how businesses identify food safety hazards, monitor critical control points and plan corrective action. A commercial quality limit doesn’t automatically become a critical limit under a food safety plan."
+          ],
+          [
+            false,
+            "For example, a crooked label with all mandatory information legible and a label missing an applicable allergen declaration call for very different assessments. A discussion about quality assurance vs quality control should never delay action on a possible safety issue."
+          ],
+          [
+            false,
+            "Under EU General Food Law, unsafe food must not be marketed. If an operator has reason to believe food fails food safety requirements and it has left its immediate control, it must initiate withdrawal immediately and inform the competent authorities. If consumers may have received it, they must be informed effectively and accurately, with a recall where other measures won’t adequately protect health. Operators must also immediately notify the authorities if they believe or have reason to believe that food they’ve put on the market may harm health, and explain the action taken to protect consumers."
+          ],
+          [
+            true,
+            "Who can approve a batch for dispatch?"
+          ],
+          [
+            false,
+            "Your manufacturing agreement should name the person or role with that authority. When discussing quality assurance vs quality control with a partner, ask what evidence that person reviews and when they must consult your brand."
+          ],
+          [
+            false,
+            "A certificate of analysis can help you assess reported test results. It won’t necessarily tell you whether the team resolved a filling discrepancy or accounted for every affected unit. The batch and lot records help establish which stock is involved."
+          ],
+          [
+            false,
+            "For a wider view of the handover, see what to expect from a dietary supplement contract manufacturer in Ireland. If you’re requesting a quotation, send us your product brief with the format, proposed specification and any checks you expect the quotation to cover. Ask which tests are included and how additional investigation costs would be agreed."
+          ],
+          [
+            true,
+            "FAQs"
+          ],
+          [
+            true,
+            "Which comes first, QA or QC?"
+          ],
+          [
+            false,
+            "You need a specification before you can judge a result. In that sense, QA comes first. Once production begins, the relationship runs both ways: findings from food quality control can expose a gap in the original plan."
+          ],
+          [
+            true,
+            "Is HACCP part of QA or QC?"
+          ],
+          [
+            false,
+            "It draws on both. Designing a hazard control plan is assurance work, while monitoring a critical limit involves checking performance. HACCP concerns food safety, so it doesn’t cover every aspect of product quality."
+          ],
+          [
+            true,
+            "Can a small team handle both functions?"
+          ],
+          [
+            false,
+            "The quality assurance vs quality control distinction describes responsibilities, not necessarily two departments. Ask how the business manages competence, review and escalation if the person who made an adjustment also checks the result."
+          ],
+          [
+            true,
+            "Does a passing retest cancel the first result?"
+          ],
+          [
+            false,
+            "No. A retest may help explain what happened. If the original measurement was invalid, the investigation should establish why. If it was valid, the team still needs to assess the affected product."
+          ],
+          [
+            true,
+            "What should a brand ask about outsourced testing?"
+          ],
+          [
+            false,
+            "Ask who takes the sample, how the laboratory identifies it and who reviews the report against the correct specification. Agree who will contact you if a result is unexpected, especially if dispatch is imminent."
+          ],
+          [
+            true,
+            "How do we assess quality assurance vs quality control in two quotes?"
+          ],
+          [
+            false,
+            "Give both suppliers the same scenario: a low fill result followed by a passing check. Ask each to explain what stock they’d hold, what evidence they’d review and who could authorise dispatch. Their answers often tell you more than a list of tests."
+          ]
+        ]
       }
     ]
   },
