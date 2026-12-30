@@ -646,6 +646,232 @@
             "Give both suppliers the same scenario: a low fill result followed by a passing check. Ask each to explain what stock they’d hold, what evidence they’d review and who could authorise dispatch. Their answers often tell you more than a list of tests."
           ]
         ]
+      },
+      {
+        "url": "https://biorevasciences.com/allergen-labelling-ireland-food-supplements/",
+        "title": "Allergen Labelling in Ireland: A Checklist for Food Supplement Brands",
+        "blocks": [
+          [
+            true,
+            "Allergen Labelling in Ireland: A Checklist for Food Supplement Brands"
+          ],
+          [
+            false,
+            "Has the carrier in a flavouring changed? Trace it back to the supplier, check the declaration and agree what needs to change on the pack before print."
+          ],
+          [
+            false,
+            "Capabilities differ by supplier, but integrated providers may handle nutraceutical packaging services, label review, FSAI notification and batch release alongside production, offering meaningful nutraceutical regulatory support as part of the same relationship."
+          ],
+          [
+            false,
+            "For prepacked supplements sold in Ireland, check every ingredient and processing aid against the EU allergen labelling list, including derivatives still present in the finished product. Unless an exemption applies, name and emphasise the relevant allergens in the ingredients list, then assess unintended cross-contact separately before deciding whether a “may contain” warning is justified."
+          ],
+          [
+            false,
+            "Your vanilla powder still tastes the same. The supplier has changed the carrier in the flavouring, though, and now the ingredients panel on the back of the pouch may need updating. That’s the sort of detail worth catching before a print run."
+          ],
+          [
+            false,
+            "At BioReva Sciences, our supplement regulatory support includes reviewing ingredient declarations, allergen statements and artwork before print. To make that review useful, send the specification for the flavouring as well as the formula for the finished powder."
+          ],
+          [
+            true,
+            "Which 14 allergens should you check?"
+          ],
+          [
+            false,
+            "The 14 allergens are shorthand for the substances and products causing allergies or intolerances listed in Annex II of Regulation (EU) No 1169/2011. For allergen labelling, check the source of each ingredient against all 14 groups, even if you expect only one or two to be relevant."
+          ],
+          [
+            false,
+            "Cereals containing gluten: wheat (including spelt and khorasan wheat), rye, barley, oats and their hybridised strains."
+          ],
+          [
+            false,
+            "Crustaceans, eggs, fish, peanuts, soybeans and milk (including lactose)."
+          ],
+          [
+            false,
+            "Specified nuts: almonds, hazelnuts, walnuts, cashews, pecans, Brazil nuts, pistachios and macadamia or Queensland nuts."
+          ],
+          [
+            false,
+            "Celery, mustard, sesame seeds, lupin and molluscs."
+          ],
+          [
+            false,
+            "Sulphur dioxide and sulphites above 10 mg/kg or 10 mg/litre, expressed as total sulphur dioxide in the product ready to consume or reconstituted as instructed."
+          ],
+          [
+            false,
+            "For a drink powder, that last distinction matters. A supplier’s figure for a concentrated fruit ingredient isn’t the figure for the prepared drink. Check contributions from all sources against the stated preparation instructions."
+          ],
+          [
+            false,
+            "The FSAI’s allergen labelling guidance is a useful starting point. For exemptions, go back to the precise wording in Annex II. A familiar ingredient name alone won’t tell you whether an exception applies."
+          ],
+          [
+            true,
+            "What should you ask the ingredient supplier?"
+          ],
+          [
+            false,
+            "Start with the exact grade and product code you’re buying. If the supplier offers three versions of the same flavour, a range-wide allergen statement may leave you guessing which one the manufacturing partner has ordered."
+          ],
+          [
+            false,
+            "For allergen labelling, look beyond the main ingredients. For a tablet, that includes the coating as well as the core. For a capsule, it includes the shell. Our guide to tablet excipients explains why ingredients that contribute little to the total weight can still have an important job."
+          ],
+          [
+            true,
+            "Supplier checklist for a new or revised formula"
+          ],
+          [
+            false,
+            "Match the current specification and allergen statement to the supplier, manufacturing site, material code and revision date."
+          ],
+          [
+            false,
+            "Request the components of blends, carriers and coatings, plus details of relevant processing aids and what remains in the food."
+          ],
+          [
+            false,
+            "Separate substances deliberately used from possible cross-contact at the supplier’s site. Ask what evidence supports any exemption."
+          ],
+          [
+            false,
+            "Agree how changes will be communicated before a substitute material enters production."
+          ],
+          [
+            false,
+            "Consider fish gelatine. Annex II exempts fish gelatine used as a carrier for vitamin or carotenoid preparations. That wording doesn’t automatically cover a fish gelatine capsule shell. For allergen labelling, the function of the material can matter just as much as its origin."
+          ],
+          [
+            true,
+            "How should allergens appear on the artwork?"
+          ],
+          [
+            false,
+            "The allergen name must stand out from the rest of the ingredients list. Bold type is one option. A contrasting background or a different type style can also work if the distinction is clear. Irish food information must be in English; other languages can appear alongside it."
+          ],
+          [
+            true,
+            "Illustrative ingredient extract, not a complete label"
+          ],
+          [
+            false,
+            "Ingredients: whey protein concentrate (milk), cocoa powder, emulsifier: lecithins (soya)."
+          ],
+          [
+            false,
+            "Here, the supplier has confirmed the lecithins come from soya. If a replacement specification says only “lecithins”, confirm the source before approving the allergen labelling. Don’t copy “soya” across from an old proof or remove it on the strength of an abbreviated description."
+          ],
+          [
+            false,
+            "Where several ingredients come from the same allergen, make the connection clear for each one. Name the particular cereal or nut, such as wheat or almond, rather than relying on “gluten” or “nuts”. The European Commission’s guidance on allergen declarations also explains why a separate “contains” box shouldn’t repeat the list."
+          ],
+          [
+            true,
+            "When is precautionary allergen labelling appropriate?"
+          ],
+          [
+            false,
+            "A shared filling line is a reason to ask questions. It isn’t, on its own, a reason to print a warning. Picture a plant-based powder packed after a milk-based blend. Where might powder collect, how is it removed and what checks show the changeover worked?"
+          ],
+          [
+            false,
+            "EU hygiene rules require relevant shared equipment and containers to be cleaned and checked at least for visible debris of the allergen before use for food that doesn’t contain it. A visually clean hopper doesn’t establish that every trace of milk protein is gone."
+          ],
+          [
+            false,
+            "Ask about transfer points, scoops, dust and rework, not just the hopper. Review the controls and the evidence for any remaining risk with the manufacturing partner. Safefood’s guidance on precautionary allergen labelling covers when to consider a warning. It mustn’t replace effective controls or stand in for declaring a deliberately added ingredient."
+          ],
+          [
+            true,
+            "Who signs off allergen labelling before print?"
+          ],
+          [
+            false,
+            "Under EU food information rules, the responsible operator is generally the business under whose name the food is marketed or, if that operator isn’t established in the EU, the importer into the Union. Agree who checks the technical evidence and who approves the final proof. A designer can preserve the bold text but can’t resolve a missing ingredient specification."
+          ],
+          [
+            true,
+            "Final artwork checklist"
+          ],
+          [
+            false,
+            "Compare the formula revision, supplier declarations and print file side by side. Stop approval if a source is unresolved."
+          ],
+          [
+            false,
+            "Read the actual-size proof. Check that every required name remains distinct if fonts change or the artwork wraps around a tub."
+          ],
+          [
+            false,
+            "Confirm the decision on precautionary allergen labelling and record why the wording is appropriate for this product."
+          ],
+          [
+            false,
+            "Match the online listing to the approved pack and withdraw obsolete artwork from use."
+          ],
+          [
+            false,
+            "Our supplement compliance guide covers the wider launch process. For a quotation, send us the formula, supplier specifications and current artwork. Flag any planned substitutions so we can discuss the allergen labelling questions before you commit to print."
+          ],
+          [
+            true,
+            "FAQs"
+          ],
+          [
+            true,
+            "Does allergen labelling in Ireland apply to online sales?"
+          ],
+          [
+            false,
+            "Yes. For prepacked supplements sold online, mandatory allergen information must be available before the customer completes the purchase and again at delivery. Check the mobile listing too, particularly if the ingredient panel appears only in a photograph."
+          ],
+          [
+            true,
+            "Do we need to print all 14 allergens on every tub?"
+          ],
+          [
+            false,
+            "No. Screen the full list, then declare what applies. A checklist of absent allergens can distract from the ingredients that actually need emphasis."
+          ],
+          [
+            true,
+            "What if the pack has no ingredients list?"
+          ],
+          [
+            false,
+            "Where a list can legally be omitted, use “contains” followed by the relevant Annex II names unless the food name itself clearly identifies the allergen concerned. Don’t assume a small bottle qualifies for an exemption."
+          ],
+          [
+            true,
+            "Does lactose-free whey remove the need for milk allergen labelling?"
+          ],
+          [
+            false,
+            "No. Removing lactose doesn’t remove the milk proteins in whey. Check the ingredient source rather than treating a lactose statement as evidence that the product is milk-free."
+          ],
+          [
+            true,
+            "Can we copy a supplier’s “may contain” warning?"
+          ],
+          [
+            false,
+            "Assess what the warning means for your finished product first. Ask which material is affected, how contact could occur and what controls are in place. Include your own packing process in the review."
+          ],
+          [
+            true,
+            "When should we revisit allergen labelling?"
+          ],
+          [
+            false,
+            "Reopen the review when a supplier, formulation, site or process changes in a way that could affect the declaration. Keep the approval date and file version together so the packing team knows which proof to use."
+          ]
+        ]
       }
     ]
   },
